@@ -1,0 +1,7 @@
+# Illustrative RDD-style class names.
+# Confirm the exact class order against the dataset/model you train.
+names:
+  0: D00 - Longitudinal crack
+  1: D10 - Transverse crack
+  2: D20 - Alligator crack
+  3: D40 - Pothole
